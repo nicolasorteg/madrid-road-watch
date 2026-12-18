@@ -1,0 +1,23 @@
+name: Comprobar rama
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  only-from-dev:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Falla si el PR no es desde dev
+
+        # variable de entorno, importante para evitar
+        # inyección de código en Actions
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+
+        # si el nombre de la rama es distinto de dev devuelve error
+        run: |
+          if [ "$HEAD_REF" != "dev" ]; then
+            echo "Solo PRs desde dev pueden ir a main"
+            exit 1
+          fi
