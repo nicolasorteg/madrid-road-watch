@@ -1,0 +1,6 @@
+@MadridRoadWatch.Api_HostAddress = http://localhost:5238
+
+GET {{MadridRoadWatch.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

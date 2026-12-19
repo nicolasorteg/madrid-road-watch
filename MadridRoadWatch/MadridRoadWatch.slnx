@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MadridRoadWatch.Api/MadridRoadWatch.Api.csproj" />
+  <Project Path="MadridRoadWatch.RazorPages/MadridRoadWatch.RazorPages.csproj" />
+  <Project Path="MadridRoadWatch.Shared/MadridRoadWatch.Shared.csproj" />
+  <Project Path="MadridRoadWatch.Tests.E2E/MadridRoadWatch.Tests.E2E.csproj" />
+  <Project Path="MadridRoadWatch.Tests/MadridRoadWatch.Tests.csproj" />
+</Solution>
